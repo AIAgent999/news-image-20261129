@@ -310,15 +310,25 @@ def icon_globe(cv, cx, cy, r, c):
 # Israel tile updated: the two met on Sunday morning. Deliberately
 # not added: Duterte's ICC trial (opens Monday 30 Nov, not a 29 Nov
 # event) and the Afghanistan school blast (28 Nov).
+# 6h optimisation round (night, ~02:35 CST): OPEC+ tile updated to
+# the formal decision (Q1 2027 quotas confirmed unchanged; full-year
+# 2027 decision deferred to 6 June 2027, capacity review to
+# end-March; Iraq/Kazakhstan dissent); Davis Cup tile updated to
+# Italy leading the final 1-0 (Musetti beat Jodar 6-7(4) 6-2 6-1,
+# Alcaraz must win to keep Spain alive, final still in progress);
+# the Ecuador tile (results only due Monday) replaced by the Hormuz
+# mine claim that leads the top entries — carried strictly as an
+# Iranian claim: unverified, no ship names released (IRGC: two
+# tankers on Saturday; army navy: one early Sunday).
 STORIES = [
     dict(icon=icon_ballot, accent=(31, 111, 183), tag="SPAIN",
          title="SPAIN VOTES IN SNAP ELECTION",
          desc="38.6M VOTERS DECIDE TODAY; POLLS FAVOUR THE PP. A WIN COULD END SANCHEZ'S 8-YEAR RULE.",
          src="REUTERS / EURONEWS"),
     dict(icon=icon_oil, accent=(176, 124, 22), tag="ENERGY",
-         title="OPEC+ TO HOLD QUOTAS FLAT IN Q1 2027",
-         desc="MINISTERS AGREE IN PRINCIPLE TO KEEP OUTPUT UNCHANGED INTO EARLY 2027 AMID THE IRAN WAR AND QUOTA ROWS.",
-         src="BLOOMBERG / REUTERS"),
+         title="OPEC+ CONFIRMS Q1 2027 QUOTAS UNCHANGED",
+         desc="Q1 2027 QUOTAS CONFIRMED UNCHANGED; 2027 FULL-YEAR DECISION PUT OFF TO JUNE 6, CAPACITY REVIEW TO END-MARCH; IRAQ AND KAZAKHSTAN DISSENT.",
+         src="OPEC / REUTERS"),
     dict(icon=icon_shield, accent=(165, 60, 30), tag="MIDDLE EAST",
          title="SAUDI ARABIA INTERCEPTS HOUTHI MISSILES",
          desc="COALITION SHOT DOWN ANOTHER MISSILE AIMED AT RIYADH ON SUNDAY; HOUTHIS THREATEN JEDDAH PORT AFTER A RAS ISA WARNING.",
@@ -332,17 +342,17 @@ STORIES = [
          desc="DPP DOUBLES ITS SEATS TO 10 AND FLIPS TAICHUNG; KMT HOLDS TAIPEI; NUCLEAR VOTE PASSES WITH 7.43M YES.",
          src="CEC / FOCUS TAIWAN"),
     dict(icon=icon_tennis, accent=(90, 140, 40), tag="SPORT",
-         title="DAVIS CUP FINAL: SPAIN V ITALY",
-         desc="ALCARAZ LEADS SPAIN IN A REMATCH IN BOLOGNA; ITALY CHASE A FOURTH STRAIGHT TITLE.",
+         title="DAVIS CUP FINAL: ITALY LEAD SPAIN 1-0",
+         desc="ITALY LEAD 1-0: MUSETTI BEAT JODAR 6-7(4) 6-2 6-1 IN THE OPENER; ALCARAZ MUST WIN TO KEEP SPAIN ALIVE.",
          src="REUTERS"),
     dict(icon=icon_talks, accent=(120, 60, 140), tag="ISRAEL",
          title="NETANYAHU, EISENKOT MEET ON UNITY DEAL",
          desc="THE TWO MET ON SUNDAY MORNING; EISENKOT GIVES LIKUD 24 HOURS TO SHOW ITS OFFER IS SERIOUS.",
          src="REUTERS / AFP"),
-    dict(icon=icon_rain, accent=(25, 130, 150), tag="ECUADOR",
-         title="ECUADOR VOTES AMID EL NINO FLOODS",
-         desc="13.8M ELECT LOCAL LEADERS TODAY; RAINS MOVED POLLING STATIONS IN FIVE PROVINCES.",
-         src="AP / AL JAZEERA"),
+    dict(icon=icon_oil, accent=(150, 40, 40), tag="HORMUZ",
+         title="IRAN SAYS TANKERS HIT MINES IN HORMUZ",
+         desc="IRAN'S NAVY SAYS TANKERS HIT MINES AND CAUGHT FIRE (IRGC: TWO SATURDAY; ARMY NAVY: ONE EARLY SUNDAY). CLAIM UNVERIFIED; NO SHIP NAMES RELEASED.",
+         src="REUTERS / IRNA"),
 ]
 
 # ---------------------------------------------------------------- layout
@@ -398,10 +408,10 @@ def render():
     for st in STORIES[1:]:
         draw_row(cv, st, 8, y, W - 16, 94)
         y += 97
-    draw_text(cv, 8, 1002, "SOURCES: REUTERS, AP, AFP, BLOOMBERG, AL JAZEERA, CEC",
+    draw_text(cv, 8, 1002, "SOURCES: REUTERS, AP, AFP, BLOOMBERG, AL JAZEERA, XINHUA, CEC",
               MUTED, 1)
-    draw_text(cv, W - 8 - text_w("EVENING EDITION", 1), 1002,
-              "EVENING EDITION", MUTED, 1)
+    draw_text(cv, W - 8 - text_w("NIGHT EDITION", 1), 1002,
+              "NIGHT EDITION", MUTED, 1)
     return cv
 
 

@@ -24,9 +24,11 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
 1. **Spain — Spain votes in snap election.** 38.6M voters decide today;
    polls favour the PP; a win could end Sánchez's 8-year rule.
    (Reuters / Euronews)
-2. **OPEC+ — OPEC+ to hold quotas flat in Q1 2027.** Ministers agreed in
-   principle to keep output unchanged into early 2027, amid the Iran
-   war and quota rows. (Bloomberg / Reuters)
+2. **OPEC+ — OPEC+ confirms Q1 2027 quotas unchanged.** The formal
+   decision is out: Q1 2027 quotas confirmed unchanged; the full-year
+   2027 decision is put off to 6 June and the capacity review to
+   end-March; Iraq and Kazakhstan dissent. (OPEC / Reuters)
+   — updated in the night 6h optimisation round.
 3. **Middle East — Saudi Arabia intercepts Houthi missiles.** Coalition
    shot down another missile aimed at Riyadh on Sunday; Houthis
    threaten Jeddah port after a Ras Isa evacuation warning.
@@ -40,14 +42,19 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
    Taipei; nuclear referendum passed with 7.43M yes. (CEC / Focus Taiwan)
    — added in the afternoon 6h optimisation round, replacing chess Game 5
    (not yet played, weakest tile).
-6. **Tennis — Davis Cup final: Spain v Italy.** Alcaraz leads Spain in a
-   rematch in Bologna; Italy chase a fourth straight title. (Reuters)
+6. **Tennis — Davis Cup final: Italy lead Spain 1-0.** Musetti beat
+   Jodar 6-7(4) 6-2 6-1 in the opener; Alcaraz must win to keep Spain
+   alive (final still in progress). (Reuters) — updated in the night
+   6h optimisation round.
 7. **Israel — Netanyahu, Eisenkot meet on unity deal.** The two met on
    Sunday morning; Eisenkot gives Likud 24 hours to show its offer is
    serious. (Reuters / AFP)
-8. **Ecuador — Ecuador votes amid El Niño floods.** 13.8M elect local
-   leaders today; rains moved polling stations in five provinces.
-   (AP / Al Jazeera)
+8. **Hormuz — Iran says tankers hit mines in Hormuz.** Iran's navy says
+   tankers hit mines and caught fire (IRGC: two on Saturday; army navy:
+   one early Sunday). Carried strictly as an Iranian claim:
+   unverified, no ship names released. (Reuters / IRNA) — added in the
+   night 6h optimisation round, replacing the Ecuador tile (results
+   only due Monday, the weakest tile).
 
 ## Date self-check
 
@@ -60,12 +67,13 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
   events of the day itself (voting, meetings, finals and races played on
   29 Nov), not results known only later.
 - No event is invented: figures use the reported numbers (e.g. 38.6M voters
-  for Spain, 13.8M for Ecuador), and claims are labelled as claims.
+  for Spain), and claims are labelled as claims (the Hormuz tile is
+  headed "IRAN SAYS" and marked "CLAIM UNVERIFIED").
 
 ## How the picture is drawn
 
 `main.py` embeds a hand-written 5×7 bitmap font (upper/lower case, digits,
 punctuation) and three hand-drawn 12×12 CJK glyphs (年, 月, 日), draws eight
 cards — one per story, each with a small program-drawn pictogram (ballot box,
-oil barrel, shield, ballot box, tennis ball, speech bubbles, rain cloud, chequered flag) — and encodes the PNG with `zlib`/`struct` only. Nothing is read from
+oil barrel, shield, ballot box, tennis ball, speech bubbles, oil barrel) — and encodes the PNG with `zlib`/`struct` only. Nothing is read from
 disk at run time, so the output is deterministic.
