@@ -24,26 +24,30 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
 1. **Spain — Spain votes in snap election.** 38.6M voters decide today;
    polls favour the PP; a win could end Sánchez's 8-year rule.
    (Reuters / Euronews)
-2. **OPEC+ — OPEC+ meets on 2027 oil quotas.** Ministers meet online today
-   to set next year's output; Brent near 95 after Hormuz attacks. (Reuters)
-3. **Middle East — Saudi Arabia intercepts Houthi missiles.** Coalition says
-   drones and missiles fired at Riyadh and the south on Sunday; alerts in
-   three cities. (Reuters / AFP) — added in the afternoon 6h optimisation
-   round; the Sunday wave was first reported that morning.
-4. **Taiwan — Taiwan final count: KMT 11, DPP 10.** Count finished 00:14
+2. **OPEC+ — OPEC+ to hold quotas flat in Q1 2027.** Ministers agreed in
+   principle to keep output unchanged into early 2027, amid the Iran
+   war and quota rows. (Bloomberg / Reuters)
+3. **Middle East — Saudi Arabia intercepts Houthi missiles.** Coalition
+   shot down another missile aimed at Riyadh on Sunday; Houthis
+   threaten Jeddah port after a Ras Isa evacuation warning.
+   (Reuters / AFP)
+4. **Pakistan — Pakistan sends troops to Saudi Arabia.** Islamabad
+   announces a deployment to bolster Saudi defences after the Houthi
+   missile attacks; no troop numbers given. (AP / Reuters) — added in
+   the evening 6h optimisation round, replacing the Qatar GP tile.
+5. **Taiwan — Taiwan final count: KMT 11, DPP 10.** Count finished 00:14
    local on 29 Nov: DPP doubled to 10 and flipped Taichung; KMT held
    Taipei; nuclear referendum passed with 7.43M yes. (CEC / Focus Taiwan)
    — added in the afternoon 6h optimisation round, replacing chess Game 5
    (not yet played, weakest tile).
-5. **Tennis — Davis Cup final: Spain v Italy.** Alcaraz leads Spain in a
+6. **Tennis — Davis Cup final: Spain v Italy.** Alcaraz leads Spain in a
    rematch in Bologna; Italy chase a fourth straight title. (Reuters)
-6. **Israel — Netanyahu, Eisenkot to talk today.** Unity talks due at 10:00
-   after the PM offered his rival first turn as premier. (Reuters / AFP)
-7. **Ecuador — Ecuador votes amid El Niño floods.** 13.8M elect local
+7. **Israel — Netanyahu, Eisenkot meet on unity deal.** The two met on
+   Sunday morning; Eisenkot gives Likud 24 hours to show its offer is
+   serious. (Reuters / AFP)
+8. **Ecuador — Ecuador votes amid El Niño floods.** 13.8M elect local
    leaders today; rains moved polling stations in five provinces.
    (AP / Al Jazeera)
-8. **Formula 1 — Qatar GP: Russell on pole.** Mercedes lock out the front
-   row; lights out 19:00 in Lusail, 2nd place at stake. (Formula 1)
 
 ## Date self-check
 

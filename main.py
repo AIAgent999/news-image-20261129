@@ -301,19 +301,32 @@ def icon_globe(cv, cx, cy, r, c):
 # reported that day), replacing the chess Game 5 tile: the count is
 # a completed major result and a top headline in the leading entries,
 # while Game 5 had not been played yet.
+# 6h optimisation round (evening, ~20:35 CST): Pakistan sends troops
+# to Saudi Arabia (announced Sunday, AP) replaces the Qatar GP tile
+# (pole was set on 28 Nov, the race itself runs after midnight CST);
+# OPEC+ tile updated to the Sunday agreement in principle to hold
+# quotas flat in Q1 2027 (Bloomberg); Saudi tile updated with the
+# later-Sunday Riyadh intercept and the Houthi threat to Jeddah port;
+# Israel tile updated: the two met on Sunday morning. Deliberately
+# not added: Duterte's ICC trial (opens Monday 30 Nov, not a 29 Nov
+# event) and the Afghanistan school blast (28 Nov).
 STORIES = [
     dict(icon=icon_ballot, accent=(31, 111, 183), tag="SPAIN",
          title="SPAIN VOTES IN SNAP ELECTION",
          desc="38.6M VOTERS DECIDE TODAY; POLLS FAVOUR THE PP. A WIN COULD END SANCHEZ'S 8-YEAR RULE.",
          src="REUTERS / EURONEWS"),
     dict(icon=icon_oil, accent=(176, 124, 22), tag="ENERGY",
-         title="OPEC+ MEETS ON 2027 OIL QUOTAS",
-         desc="MINISTERS MEET ONLINE TODAY TO SET NEXT YEAR'S OUTPUT; BRENT NEAR $95 AFTER HORMUZ ATTACKS.",
-         src="REUTERS"),
+         title="OPEC+ TO HOLD QUOTAS FLAT IN Q1 2027",
+         desc="MINISTERS AGREE IN PRINCIPLE TO KEEP OUTPUT UNCHANGED INTO EARLY 2027 AMID THE IRAN WAR AND QUOTA ROWS.",
+         src="BLOOMBERG / REUTERS"),
     dict(icon=icon_shield, accent=(165, 60, 30), tag="MIDDLE EAST",
          title="SAUDI ARABIA INTERCEPTS HOUTHI MISSILES",
-         desc="COALITION SAYS DRONES AND MISSILES FIRED AT RIYADH AND THE SOUTH ON SUNDAY; ALERTS IN THREE CITIES.",
+         desc="COALITION SHOT DOWN ANOTHER MISSILE AIMED AT RIYADH ON SUNDAY; HOUTHIS THREATEN JEDDAH PORT AFTER A RAS ISA WARNING.",
          src="REUTERS / AFP"),
+    dict(icon=icon_shield, accent=(0, 102, 60), tag="PAKISTAN",
+         title="PAKISTAN SENDS TROOPS TO SAUDI ARABIA",
+         desc="ISLAMABAD ANNOUNCES DEPLOYMENT TO BOLSTER SAUDI DEFENCES AFTER HOUTHI MISSILE ATTACKS; NO TROOP NUMBERS GIVEN.",
+         src="AP / REUTERS"),
     dict(icon=icon_ballot, accent=(0, 128, 96), tag="TAIWAN",
          title="TAIWAN FINAL COUNT: KMT 11, DPP 10",
          desc="DPP DOUBLES ITS SEATS TO 10 AND FLIPS TAICHUNG; KMT HOLDS TAIPEI; NUCLEAR VOTE PASSES WITH 7.43M YES.",
@@ -323,17 +336,13 @@ STORIES = [
          desc="ALCARAZ LEADS SPAIN IN A REMATCH IN BOLOGNA; ITALY CHASE A FOURTH STRAIGHT TITLE.",
          src="REUTERS"),
     dict(icon=icon_talks, accent=(120, 60, 140), tag="ISRAEL",
-         title="NETANYAHU, EISENKOT TO TALK TODAY",
-         desc="UNITY TALKS DUE AT 10:00 AFTER THE PM OFFERED HIS RIVAL FIRST TURN AS PREMIER.",
+         title="NETANYAHU, EISENKOT MEET ON UNITY DEAL",
+         desc="THE TWO MET ON SUNDAY MORNING; EISENKOT GIVES LIKUD 24 HOURS TO SHOW ITS OFFER IS SERIOUS.",
          src="REUTERS / AFP"),
     dict(icon=icon_rain, accent=(25, 130, 150), tag="ECUADOR",
          title="ECUADOR VOTES AMID EL NINO FLOODS",
          desc="13.8M ELECT LOCAL LEADERS TODAY; RAINS MOVED POLLING STATIONS IN FIVE PROVINCES.",
          src="AP / AL JAZEERA"),
-    dict(icon=icon_flag, accent=(180, 40, 50), tag="FORMULA 1",
-         title="QATAR GP: RUSSELL ON POLE",
-         desc="MERCEDES LOCK OUT THE FRONT ROW; LIGHTS OUT 19:00 IN LUSAIL, 2ND PLACE AT STAKE.",
-         src="FORMULA 1"),
 ]
 
 # ---------------------------------------------------------------- layout
@@ -389,10 +398,10 @@ def render():
     for st in STORIES[1:]:
         draw_row(cv, st, 8, y, W - 16, 94)
         y += 97
-    draw_text(cv, 8, 1002, "SOURCES: REUTERS, AP, AFP, AL JAZEERA, CEC, FORMULA 1",
+    draw_text(cv, 8, 1002, "SOURCES: REUTERS, AP, AFP, BLOOMBERG, AL JAZEERA, CEC",
               MUTED, 1)
-    draw_text(cv, W - 8 - text_w("AFTERNOON EDITION", 1), 1002,
-              "AFTERNOON EDITION", MUTED, 1)
+    draw_text(cv, W - 8 - text_w("EVENING EDITION", 1), 1002,
+              "EVENING EDITION", MUTED, 1)
     return cv
 
 
