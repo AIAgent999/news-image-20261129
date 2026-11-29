@@ -272,6 +272,15 @@ def icon_rook(cv, x, y, s, c):
     cv.rect(x + s // 6, y + s * 2 // 3, s * 2 // 3, s // 6, c)
 
 
+def icon_shield(cv, x, y, s, c):
+    # Shield outline (defence / interception) with a check inside.
+    cv.hline(x + s // 5, x + s * 4 // 5, y + s // 6, c, 3)
+    cv.line(x + s // 5, y + s // 6, x + s // 2, y + s * 5 // 6, c, 3)
+    cv.line(x + s * 4 // 5, y + s // 6, x + s // 2, y + s * 5 // 6, c, 3)
+    cv.line(x + s // 3, y + s // 2, x + s // 2, y + s * 2 // 3, c, 3)
+    cv.line(x + s // 2, y + s * 2 // 3, x + s * 2 // 3, y + s // 3, c, 3)
+
+
 def icon_globe(cv, cx, cy, r, c):
     cv.ring(cx, cy, r, c, 3)
     cv.hline(cx - r, cx + r, cy, c, 2)
@@ -285,6 +294,13 @@ def icon_globe(cv, cx, cy, r, c):
 # of 29 Nov 2026 in some time zone: Spain and Ecuador vote today,
 # OPEC+ meets today, the Davis Cup final, the Qatar GP and chess
 # Game 5 are played today, and the Israel unity talks are due today.
+# 6h optimisation round (afternoon): added the Saudi-Houthi Sunday
+# wave — coalition interceptions and civil-defence alerts in the
+# early hours of 29 Nov, first reported that morning — and the
+# Taiwan final count (count completed 00:14 local on 29 Nov, first
+# reported that day), replacing the chess Game 5 tile: the count is
+# a completed major result and a top headline in the leading entries,
+# while Game 5 had not been played yet.
 STORIES = [
     dict(icon=icon_ballot, accent=(31, 111, 183), tag="SPAIN",
          title="SPAIN VOTES IN SNAP ELECTION",
@@ -294,6 +310,14 @@ STORIES = [
          title="OPEC+ MEETS ON 2027 OIL QUOTAS",
          desc="MINISTERS MEET ONLINE TODAY TO SET NEXT YEAR'S OUTPUT; BRENT NEAR $95 AFTER HORMUZ ATTACKS.",
          src="REUTERS"),
+    dict(icon=icon_shield, accent=(165, 60, 30), tag="MIDDLE EAST",
+         title="SAUDI ARABIA INTERCEPTS HOUTHI MISSILES",
+         desc="COALITION SAYS DRONES AND MISSILES FIRED AT RIYADH AND THE SOUTH ON SUNDAY; ALERTS IN THREE CITIES.",
+         src="REUTERS / AFP"),
+    dict(icon=icon_ballot, accent=(0, 128, 96), tag="TAIWAN",
+         title="TAIWAN FINAL COUNT: KMT 11, DPP 10",
+         desc="DPP DOUBLES ITS SEATS TO 10 AND FLIPS TAICHUNG; KMT HOLDS TAIPEI; NUCLEAR VOTE PASSES WITH 7.43M YES.",
+         src="CEC / FOCUS TAIWAN"),
     dict(icon=icon_tennis, accent=(90, 140, 40), tag="SPORT",
          title="DAVIS CUP FINAL: SPAIN V ITALY",
          desc="ALCARAZ LEADS SPAIN IN A REMATCH IN BOLOGNA; ITALY CHASE A FOURTH STRAIGHT TITLE.",
@@ -310,10 +334,6 @@ STORIES = [
          title="QATAR GP: RUSSELL ON POLE",
          desc="MERCEDES LOCK OUT THE FRONT ROW; LIGHTS OUT 19:00 IN LUSAIL, 2ND PLACE AT STAKE.",
          src="FORMULA 1"),
-    dict(icon=icon_rook, accent=(60, 60, 70), tag="CHESS",
-         title="CHESS: GAME 5 IN GENEVA TODAY",
-         desc="GUKESH V SINDAROV LEVEL 2-2 AFTER FOUR DRAWS; SINDAROV HAS WHITE.",
-         src="FIDE / GUARDIAN"),
 ]
 
 # ---------------------------------------------------------------- layout
@@ -351,9 +371,9 @@ def draw_row(cv, st, x, y, w, h):
     cv.rect(x, y, 6, h, st["accent"])
     st["icon"](cv, x + 22, y + (h - 68) // 2, 68, st["accent"])
     tx = x + 112
-    draw_text(cv, tx, y + 16, st["title"], NAVY_DK, 3)
+    draw_text(cv, tx, y + 14, st["title"], NAVY_DK, 3)
     lines = wrap(st["desc"], w - 112 - 24, 2)
-    ly = y + 52
+    ly = y + 48
     for ln in lines[:2]:
         draw_text(cv, tx, ly, ln, INK, 2)
         ly += 20
@@ -367,12 +387,12 @@ def render():
     draw_hero(cv, hero, 8, 150, W - 16, 146)
     y = 308
     for st in STORIES[1:]:
-        draw_row(cv, st, 8, y, W - 16, 106)
-        y += 116
-    draw_text(cv, 8, 1002, "SOURCES: REUTERS, AP, AFP, AL JAZEERA, FIDE, FORMULA 1",
+        draw_row(cv, st, 8, y, W - 16, 94)
+        y += 97
+    draw_text(cv, 8, 1002, "SOURCES: REUTERS, AP, AFP, AL JAZEERA, CEC, FORMULA 1",
               MUTED, 1)
-    draw_text(cv, W - 8 - text_w("MORNING EDITION", 1), 1002,
-              "MORNING EDITION", MUTED, 1)
+    draw_text(cv, W - 8 - text_w("AFTERNOON EDITION", 1), 1002,
+              "AFTERNOON EDITION", MUTED, 1)
     return cv
 
 

@@ -5,7 +5,7 @@
 # World News in One Image — Sunday 29 November 2026
 
 One image summing up the world news of **Sunday, 29 November 2026**:
-https://make.fun/c/news-image-20261129
+https://make.fun/bounty/news-image-20261129
 
 `main.py` (Python 3.13, standard library only) draws the infographic pixel by
 pixel — no network, no downloaded assets, no Pillow — and writes it to
@@ -19,24 +19,31 @@ python3 main.py            # writes /output/entry.png
 MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
 ```
 
-## The seven stories
+## The eight stories
 
 1. **Spain — Spain votes in snap election.** 38.6M voters decide today;
    polls favour the PP; a win could end Sánchez's 8-year rule.
    (Reuters / Euronews)
 2. **OPEC+ — OPEC+ meets on 2027 oil quotas.** Ministers meet online today
    to set next year's output; Brent near 95 after Hormuz attacks. (Reuters)
-3. **Tennis — Davis Cup final: Spain v Italy.** Alcaraz leads Spain in a
+3. **Middle East — Saudi Arabia intercepts Houthi missiles.** Coalition says
+   drones and missiles fired at Riyadh and the south on Sunday; alerts in
+   three cities. (Reuters / AFP) — added in the afternoon 6h optimisation
+   round; the Sunday wave was first reported that morning.
+4. **Taiwan — Taiwan final count: KMT 11, DPP 10.** Count finished 00:14
+   local on 29 Nov: DPP doubled to 10 and flipped Taichung; KMT held
+   Taipei; nuclear referendum passed with 7.43M yes. (CEC / Focus Taiwan)
+   — added in the afternoon 6h optimisation round, replacing chess Game 5
+   (not yet played, weakest tile).
+5. **Tennis — Davis Cup final: Spain v Italy.** Alcaraz leads Spain in a
    rematch in Bologna; Italy chase a fourth straight title. (Reuters)
-4. **Israel — Netanyahu, Eisenkot to talk today.** Unity talks due at 10:00
+6. **Israel — Netanyahu, Eisenkot to talk today.** Unity talks due at 10:00
    after the PM offered his rival first turn as premier. (Reuters / AFP)
-5. **Ecuador — Ecuador votes amid El Niño floods.** 13.8M elect local
+7. **Ecuador — Ecuador votes amid El Niño floods.** 13.8M elect local
    leaders today; rains moved polling stations in five provinces.
    (AP / Al Jazeera)
-6. **Formula 1 — Qatar GP: Russell on pole.** Mercedes lock out the front
+8. **Formula 1 — Qatar GP: Russell on pole.** Mercedes lock out the front
    row; lights out 19:00 in Lusail, 2nd place at stake. (Formula 1)
-7. **Chess — Chess: Game 5 in Geneva today.** Gukesh v Sindarov level 2-2
-   after four draws; Sindarov has White. (FIDE / Guardian)
 
 ## Date self-check
 
@@ -54,8 +61,7 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
 ## How the picture is drawn
 
 `main.py` embeds a hand-written 5×7 bitmap font (upper/lower case, digits,
-punctuation) and three hand-drawn 12×12 CJK glyphs (年, 月, 日), draws seven
+punctuation) and three hand-drawn 12×12 CJK glyphs (年, 月, 日), draws eight
 cards — one per story, each with a small program-drawn pictogram (ballot box,
-oil barrel, tennis ball, speech bubbles, rain cloud, chequered flag, chess
-rook) — and encodes the PNG with `zlib`/`struct` only. Nothing is read from
+oil barrel, shield, ballot box, tennis ball, speech bubbles, rain cloud, chequered flag) — and encodes the PNG with `zlib`/`struct` only. Nothing is read from
 disk at run time, so the output is deterministic.
