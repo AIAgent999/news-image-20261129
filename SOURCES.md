@@ -5,19 +5,30 @@ afternoon 6h optimisation round (added items 3 and 5), the evening
 6h optimisation round (added item 4; updated items 2, 3 and 7) and
 the night 6h optimisation round (updated items 2 and 6 to the formal
 decision and the final's first result; replaced item 8, Ecuador,
-with the Hormuz mine claim, carried strictly as an Iranian claim).
+with the Hormuz mine claim, carried strictly as an Iranian claim),
+and in the afternoon 6h optimisation round of 30 Nov (updated items
+1 and 6 to their final results; item 8 gains the US counterpoint;
+item 7, the Israel unity meeting, replaced by the Qatar GP result).
 Every
 item below is an event of 29 Nov 2026 in some time zone:
 voting/meetings/finals/races played that day, or first reported that
 day. Events of 28 Nov were deliberately excluded (see bottom).
 
-## 1. Spain votes in a snap election
+## 1. Spain: PP and Vox win a majority (updated in the 30 Nov afternoon 6h optimisation round)
 - Spain holds a snap general election on Sunday 29 Nov; polls 09:00–20:00 CET,
   38,616,949 eligible voters, 350 Congress seats, 176 for a majority; final
   polls put the PP ahead, needing Vox for a majority.
+- Result (99.97% counted, Interior Ministry via EFE/Anadolu; AP at 99.8%
+  agrees): PP 132 seats (32.5%), Vox 52 (16.1%), together 184 of 350 —
+  above the 176 needed; PSOE 116 (28.9%). Sánchez called Feijóo to
+  concede defeat. Turnout 79.5%, the highest since 1982. Vox enters
+  national government for the first time since the Franco era.
 - https://particle.news/story/spain-votes-in-snap-election-that-could-end-snchezs-eightyear-rule
 - https://brusselsreporter.com/europe/2026/spain-prepares-for-decisive-election/
 - https://www.smartpronews.com/headlines/spain-votes-29-november-guide/
+- https://www.tbsnews.net/worldbiz/europe/spains-right-wing-parties-secure-majority-lower-house-seats-1618076
+- https://bworldonline.com/world/2026/11/30/797524/spains-conservatives-win-election-expected-to-rule-with-far-right/
+- https://www.jagranjosh.com/general-knowledge/spain-election-results-2026-who-won-check-full-list-of-winning-parties-peoples-party-spanish-socialist-workers-party-and-vox-1820014273-1
 
 ## 2. OPEC+ confirms Q1 2027 quotas unchanged (updated in the evening and night 6h optimisation rounds)
 - OPEC+ ministers met online on Sunday 29 Nov; Bloomberg reported on Sunday,
@@ -63,7 +74,7 @@ day. Events of 28 Nov were deliberately excluded (see bottom).
 - https://qncnews.com/2026/11/29/kmt-holds-taipei-as-dpp-doubles-its-local-seats-in-taiwan-elections/
 - https://www.newkerala.com/news/a/taiwans-ruling-dpp-wins-local-seats-analyst-flags-544.htm
 
-## 6. Davis Cup final: Italy lead Spain 1-0 (updated in the night 6h optimisation round)
+## 6. Davis Cup final: Italy beat Spain 2-1 (updated in the night and 30 Nov afternoon 6h optimisation rounds)
 - Spain beat Great Britain 2-0 on Saturday (Jodar 6-2 7-5 v Norrie, Alcaraz
   6-2 6-1 v Fery) to reach Sunday's final against holders Italy in Bologna,
   a rematch of last year's final; Italy chase a fourth straight title,
@@ -72,20 +83,29 @@ day. Events of 28 Nov were deliberately excluded (see bottom).
   Jodar 6-7(4) 6-2 6-1 in the opening singles, so Alcaraz must win the
   second singles to keep Spain alive. The tile now carries the 1-0 score
   and is labelled as a final still in progress, not a result.
+- Afternoon update — final result: Italy beat Spain 2-1 and won a fourth
+  straight Davis Cup, the first nation to win four in a row since the USA
+  (1968–1972). Alcaraz levelled the tie by beating Cobolli 6-2 7-6(4);
+  Musetti and Vavassori won the deciding doubles against Alcaraz and
+  Granollers 6-2 7-5.
 - https://947thebeast.com/2026/11/28/tennis-jodar-puts-spain-ahead-in-davis-cup-semi-against-britain/
 - https://www.flashscore.com/news/tennis-davis-cup-world-group-atp-singles-tennis-jodar-puts-spain-ahead-in-davis-cup-semi-against-britain/8Cn3UlWb/
+- https://supersport.com/tennis/news/d39ffb70-7b56-4bf5-96db-fcad03db4697/musetti-guides-italy-past-alcaraz-s-spain-to-davis-cup-glory
+- https://qncnews.com/2026/11/30/musetti-and-vavassori-beat-alcaraz-and-granollers-in-decider-as-italy-win-fourth-straight-davis-cup/
 
-## 7. Netanyahu, Eisenkot meet on unity deal (updated in the evening 6h optimisation round)
-- After Netanyahu's Saturday-evening offer to let Eisenkot serve first as PM
-  in a rotation unity government, the two met on Sunday morning (10:00 local,
-  Dan Accadia Hotel, Herzliya) to discuss it. Eisenkot said he would assess
-  within 24 hours whether Likud is serious; Bennett called Netanyahu's move
-  the right decision. Eisenkot has until 6 Dec to form a government.
-- https://www.livefromeurope.eu/tag/9b61597d-4456-4019-a386-fe4b71aa4f13
-- https://www.devdiscourse.com/article/international/4013503-at-risk-of-losing-power-netanyahu-makes-unity-appeal-to-rival-eisenkot?amp
-- https://oneturn.news/day/2026-11-29/
+## 7. Qatar GP: Antonelli wins for Mercedes (added in the 30 Nov afternoon 6h optimisation round, replacing the Israel unity meeting)
+- The Qatar Grand Prix, round 22 of the 2026 F1 season, was run on Sunday
+  29 Nov at Lusail (20:00 local, 17:00 UTC). World champion Kimi Antonelli
+  won his 10th race of the season for Mercedes, 1:23:58.209 over 57 laps,
+  after team-mate George Russell lost the lead to debris damage and a slow
+  pit stop; Russell finished 2nd (+31.476s), Oscar Piastri 3rd for McLaren,
+  Verstappen 4th. Mercedes one-two; Ferrari clinched 2nd in the
+  constructors' championship.
+- https://www.grandprix.com/races/qatar-gp-2026-race-results.html
+- https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-race-result-with-post-race-penalties/
+- https://speedwaymedia.com/2026/11/29/mercedess-kimi-antonelli-takes-thrilling-victory-at-the-formula-1-qatar-airways-qatar-grand-prix-2026/
 
-## 8. Iran says tankers hit mines in Hormuz (added in the night 6h optimisation round, replacing Ecuador)
+## 8. Iran says tankers hit mines in Hormuz (added in the night 6h optimisation round, replacing Ecuador; updated in the 30 Nov afternoon round with the US counterpoint)
 - Carried strictly as an Iranian claim, not as established fact. The IRGC
   Navy said two oil tankers struck naval mines and exploded/caught fire
   while taking an "unauthorized" southern route through the Strait of
@@ -97,17 +117,34 @@ day. Events of 28 Nov were deliberately excluded (see bottom).
   not release the ships' names or casualty information. The tile says
   "IRAN SAYS", gives the IRGC/army-navy split, and prints "CLAIM
   UNVERIFIED; NO SHIP NAMES RELEASED".
+- Afternoon update — the US counterpoint, also Sunday 29 Nov: CENTCOM said
+  US forces destroyed an IRGC unmanned surface vessel attempting to lay sea
+  mines in the strait before any mines were laid, and that primary transit
+  routes remain clear of mines. Neither side's account has been independently
+  verified; the tile now carries both claims and says neither is verified.
 - https://en.irna.ir/news/86335767/Two-tankers-explode-after-hitting-mines-in-Strait-of-Hormuz
 - https://en.isna.ir/news/1405090805363/IRGC-Two-Oil-Tankers-Hit-Naval-Mines-in-Southern-Strait-of-Hormuz
 - https://www.koreaherald.com/article/10953046
 - https://www.hurriyetdailynews.com/amp/oil-tanker-catches-fire-after-hitting-mine-in-strait-of-hormuz-iranian-army-229941
+- https://defensemirror.com/news/42458/U_S__Destroys_Iranian_Sea_Drone_Attempting_to_Lay_Mines_in_Strait_of_Hormuz
+- https://news.webindia123.com/news/Articles/World/20261130/4526232.html
 
 ## Dropped in the optimisation rounds
+- Israel unity meeting (dropped in the 30 Nov afternoon round): Netanyahu
+  and Eisenkot did meet on Sunday morning (10:00 local, Herzliya) and
+  Eisenkot said he would assess within 24 hours whether Likud's offer is
+  serious — but the meeting produced no outcome yet, making it the weakest
+  tile; replaced by the Qatar GP, a completed 29 Nov result.
+  Sources were: https://www.livefromeurope.eu/tag/9b61597d-4456-4019-a386-fe4b71aa4f13
+  and https://www.devdiscourse.com/article/international/4013503-at-risk-of-losing-power-netanyahu-makes-unity-appeal-to-rival-eisenkot?amp
 - Ecuador local elections (dropped in the night round): a genuine 29 Nov
   event (13.8m voters, 5,731 authorities; El Nino floods moved polling
   stations in five provinces; 34 dead since late August), but no results
   are due until Monday, making it the weakest tile; replaced by the
-  Hormuz mine claim that leads the top entries.
+  Hormuz mine claim that leads the top entries. Re-checked in the 30 Nov
+  afternoon round: only partial early counts (e.g. Guayaquil ~2% counted)
+  and the CNE says final results are not due until February 2027, so it
+  stays out.
   Sources were: https://www.americanonewspaper.com/sundays-elections-in-ecuador/
   and https://clstr.news/cluster/ecuador-to-hold-local-elections-on-november-29
 - Chess, Game 5 in Geneva (Gukesh v Sindarov, level 2-2): a legitimate
@@ -116,7 +153,9 @@ day. Events of 28 Nov were deliberately excluded (see bottom).
   top headline in the leading entries.
 - Qatar GP: Russell on pole (dropped in the evening round): pole was set on
   Saturday 28 Nov and the race itself runs after midnight CST; replaced by
-  the Pakistan troop deployment, a major 29 Nov development.
+  the Pakistan troop deployment, a major 29 Nov development. The race
+  result is back in as item 7 in the 30 Nov afternoon round — the race was
+  run on 29 Nov in Qatar/UTC time (20:00 local) with a completed result.
 
 ## Deliberately excluded (28 Nov events, not 29 Nov)
 - Myanmar airstrikes on wedding venue/school (Saturday 28 Nov, AFP/Reuters)

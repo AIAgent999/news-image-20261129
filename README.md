@@ -21,9 +21,10 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
 
 ## The eight stories
 
-1. **Spain — Spain votes in snap election.** 38.6M voters decide today;
-   polls favour the PP; a win could end Sánchez's 8-year rule.
-   (Reuters / Euronews)
+1. **Spain — Spain: PP and Vox win majority.** PP 132 seats, Vox 52:
+   together 184 of 350, above the 176 needed; PSOE 116. Sánchez
+   concedes; turnout 79.5%, highest since 1982. (AP / Reuters)
+   — updated to the result in the 30 Nov afternoon 6h optimisation round.
 2. **OPEC+ — OPEC+ confirms Q1 2027 quotas unchanged.** The formal
    decision is out: Q1 2027 quotas confirmed unchanged; the full-year
    2027 decision is put off to 6 June and the capacity review to
@@ -42,19 +43,21 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
    Taipei; nuclear referendum passed with 7.43M yes. (CEC / Focus Taiwan)
    — added in the afternoon 6h optimisation round, replacing chess Game 5
    (not yet played, weakest tile).
-6. **Tennis — Davis Cup final: Italy lead Spain 1-0.** Musetti beat
-   Jodar 6-7(4) 6-2 6-1 in the opener; Alcaraz must win to keep Spain
-   alive (final still in progress). (Reuters) — updated in the night
-   6h optimisation round.
-7. **Israel — Netanyahu, Eisenkot meet on unity deal.** The two met on
-   Sunday morning; Eisenkot gives Likud 24 hours to show its offer is
-   serious. (Reuters / AFP)
-8. **Hormuz — Iran says tankers hit mines in Hormuz.** Iran's navy says
-   tankers hit mines and caught fire (IRGC: two on Saturday; army navy:
-   one early Sunday). Carried strictly as an Iranian claim:
-   unverified, no ship names released. (Reuters / IRNA) — added in the
-   night 6h optimisation round, replacing the Ecuador tile (results
-   only due Monday, the weakest tile).
+6. **Tennis — Davis Cup final: Italy beat Spain 2-1.** Italy win a fourth
+   straight title: Alcaraz levelled it, then Musetti and Vavassori won
+   the deciding doubles 6-2 7-5. (Reuters) — updated to the final
+   result in the 30 Nov afternoon 6h optimisation round.
+7. **Qatar GP — Qatar GP: Antonelli wins for Mercedes.** World champion
+   Antonelli wins his 10th race of 2026, leading a Mercedes one-two;
+   Russell 2nd, Piastri 3rd. (Formula 1 / Reuters) — added in the
+   30 Nov afternoon 6h optimisation round, replacing the Israel unity
+   meeting (no outcome yet, weakest tile).
+8. **Hormuz — Iran says tankers hit mines in Hormuz.** Iran says tankers
+   hit mines and caught fire; the US says it sank a mine-laying sea
+   drone and routes are clear. Neither claim verified; no ship names.
+   (Reuters / IRNA) — added in the night 6h optimisation round,
+   replacing the Ecuador tile (results only due Monday, the weakest
+   tile); US counterpoint added in the 30 Nov afternoon round.
 
 ## Date self-check
 
@@ -75,5 +78,5 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
 `main.py` embeds a hand-written 5×7 bitmap font (upper/lower case, digits,
 punctuation) and three hand-drawn 12×12 CJK glyphs (年, 月, 日), draws eight
 cards — one per story, each with a small program-drawn pictogram (ballot box,
-oil barrel, shield, ballot box, tennis ball, speech bubbles, oil barrel) — and encodes the PNG with `zlib`/`struct` only. Nothing is read from
+oil barrel, shield, ballot box, tennis ball, checkered flag, oil barrel) — and encodes the PNG with `zlib`/`struct` only. Nothing is read from
 disk at run time, so the output is deterministic.
