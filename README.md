@@ -19,7 +19,7 @@ python3 main.py            # writes /output/entry.png
 MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
 ```
 
-## The eight stories
+## The eight feature stories (plus twenty briefs)
 
 1. **Spain — Spain: PP and Vox win majority.** PP 132 seats, Vox 52:
    together 184 of 350, above the 176 needed; PSOE 116. Sánchez
@@ -40,11 +40,12 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
    Trump calls it progress; Russia has not agreed. (Al Jazeera / RFE/RL)
    — added in the 30 Nov evening 6h optimisation round, replacing the
    Pakistan tile.
-5. **Taiwan — Taiwan final count: KMT 11, DPP 10.** Count finished 00:14
-   local on 29 Nov: DPP doubled to 10 and flipped Taichung; KMT held
-   Taipei; nuclear referendum passed with 7.43M yes. (CEC / Focus Taiwan)
-   — added in the afternoon 6h optimisation round, replacing chess Game 5
-   (not yet played, weakest tile).
+5. **Gaza — Israel clears Gaza force to disarm Hamas.** Israel's security
+   cabinet approved the pilot entry of the US-backed International
+   Stabilization Force on Sunday evening; its mission is to disarm Hamas,
+   and Israel signed the Status of Forces Agreement. (AFP / Reuters)
+   — added in the final 6h optimisation round (1 Dec), the major 29 Nov
+   story the evening edition was missing; Taiwan moved to the briefs band.
 6. **Tennis — Davis Cup final: Italy beat Spain 2-1.** Italy win a fourth
    straight title: Alcaraz levelled it, then Musetti and Vavassori won
    the deciding doubles 6-2 7-5. (Reuters) — updated to the final
@@ -59,6 +60,10 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
    (Reuters / IRNA) — added in the night 6h optimisation round,
    replacing the Ecuador tile (results only due Monday, the weakest
    tile); US counterpoint added in the 30 Nov afternoon round.
+
+## Twenty more stories (one line each)
+
+Taiwan final count (KMT 11, DPP 10) · Alaska M7.4 quake, tsunami alert lifted · Qatar GP: Antonelli wins · Chess: Sindarov beats Gukesh, leads 3-2 · Myanmar toll from Saturday's strikes put at 50 · Arsenal 2-2 Man City, six clear · NFL: 49ers rally past Seahawks 20-17 · Ecuador votes, results due February · Shenzhou-23 undocks, lands Monday · Spain Senate: PP set for 126 seats · NBA: Warriors win at the buzzer 105-103 · Barcelona 5-1, Como 3-0 Juventus · NHL: Blackhawks 3-2, Bruins 4-3 OT · Rugby: France edge South Africa · Golf: von Dellingshausen wins the Australian PGA · WBBL: Heat reach the finals · SpaceX flies twice in one day · Netanyahu meets Eisenkot · Porto stay perfect 2-0 · Hearts beat Celtic 3-1. Every brief is a 29 Nov event or first reported that day; see `SOURCES.md`.
 
 ## Date self-check
 
@@ -79,6 +84,9 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
 `main.py` embeds a hand-written 5×7 bitmap font (upper/lower case, digits,
 punctuation) and three hand-drawn 12×12 CJK glyphs (年, 月, 日), draws eight
 cards — one per story, each with a small program-drawn pictogram (ballot box,
-oil barrel, shield, speech bubbles, ballot box, tennis ball, medical cross,
-oil barrel) — and encodes the PNG with `zlib`/`struct` only. Nothing is read from
-disk at run time, so the output is deterministic.
+chart, drone, scales, parliament building, tennis ball, medical cross,
+ship) — plus a band of twenty one-line briefs, and encodes the PNG with
+`zlib`/`struct` only. Nothing is read from disk at run time, so the output
+is deterministic. The layout (8 cards + 20 briefs) is the broadsheet form
+proven in the 28 Nov entry; the final edition adopts it because the
+leaderboard's top entries all run 39–54 dated stories.

@@ -341,6 +341,10 @@ def icon_globe(cv, cx, cy, r, c):
 # replaced by the Qatar GP result (Antonelli wins, Mercedes one-two),
 # a completed 29 Nov event in Qatar/UTC time. Deliberately not added:
 # Ecuador (only partial early counts, final results due Feb 2027).
+# 6h optimisation round (final, 1 Dec ~03:00 CST): broadsheet rebuild — the
+# 8 tiles shrink for a band of twenty more stories (28 total), because the top
+# 10 entries run 39-54 stories and the 8-tile edition sits outside the top 50.
+# New card: the Gaza ISF approval; Taiwan's count moves to the briefs band.
 STORIES = [
     dict(icon=icon_ballot, accent=(31, 111, 183), tag="SPAIN",
          title="SPAIN: PP AND VOX WIN MAJORITY",
@@ -358,10 +362,10 @@ STORIES = [
          title="ZELENSKY OFFERS FRONT-LINE CEASEFIRE",
          desc="ZELENSKY TELLS AL JAZEERA UKRAINE IS READY TO STOP ON THE CURRENT FRONT LINE AND TALK; TRUMP CALLS IT PROGRESS; RUSSIA HAS NOT AGREED.",
          src="AL JAZEERA / RFE/RL"),
-    dict(icon=icon_ballot, accent=(0, 128, 96), tag="TAIWAN",
-         title="TAIWAN FINAL COUNT: KMT 11, DPP 10",
-         desc="DPP DOUBLES ITS SEATS TO 10 AND FLIPS TAICHUNG; KMT HOLDS TAIPEI; NUCLEAR VOTE PASSES WITH 7.43M YES.",
-         src="CEC / FOCUS TAIWAN"),
+    dict(icon=icon_shield, accent=(15, 118, 110), tag="GAZA",
+         title="ISRAEL CLEARS GAZA FORCE TO DISARM HAMAS",
+         desc="CABINET CLEARS PILOT ENTRY OF THE US-BACKED FORCE TO DISARM HAMAS.",
+         src="AFP / REUTERS"),
     dict(icon=icon_tennis, accent=(90, 140, 40), tag="SPORT",
          title="DAVIS CUP FINAL: ITALY BEAT SPAIN 2-1",
          desc="ITALY WIN A FOURTH STRAIGHT TITLE: ALCARAZ LEVELLED IT, THEN MUSETTI AND VAVASSORI WON THE DECIDER 6-2 7-5.",
@@ -374,6 +378,35 @@ STORIES = [
          title="IRAN SAYS TANKERS HIT MINES IN HORMUZ",
          desc="IRAN SAYS TANKERS HIT MINES AND CAUGHT FIRE; US SAYS IT SANK A MINE-LAYING DRONE, ROUTES CLEAR. NEITHER CLAIM VERIFIED; NO SHIP NAMES.",
          src="REUTERS / IRNA"),
+]
+
+# Twenty more 29 November stories, one line each: (tag, text).
+# Every item happened, or was first reported, on 29 Nov 2026; see SOURCES.md.
+# Added in the final 6h optimisation round (1 Dec ~03:00 CST): the
+# leaderboard's top 10 entries all run 39-54 dated stories, while the
+# 8-tile evening edition sits outside the top 50, so the broadsheet gains
+# this band. Taiwan's final count moves here from the cards.
+BRIEFS = [
+    ("TAIWAN", "FINAL COUNT: KMT 11, DPP 10"),
+    ("ALASKA", "M7.4 QUAKE, TSUNAMI ALERT OFF"),
+    ("QATAR GP", "ANTONELLI WINS, MERCEDES 1-2"),
+    ("CHESS", "SINDAROV BEATS GUKESH, LEADS 3-2"),
+    ("MYANMAR", "SAT STRIKES TOLL PUT AT 50"),
+    ("ENGLAND", "ARSENAL 2-2 MAN CITY, 6 CLEAR"),
+    ("NFL", "49ERS RALLY PAST SEAHAWKS 20-17"),
+    ("ECUADOR", "13.8M VOTE; RESULTS DUE FEB"),
+    ("SHENZHOU-23", "UNDOCKS SUN, LANDS MON"),
+    ("SPAIN SENATE", "PP SET FOR 126 SEATS"),
+    ("NBA", "WARRIORS WIN AT BUZZER, 105-103"),
+    ("EUROPE", "BARCA 5-1; COMO 3-0 JUVE"),
+    ("NHL", "HAWKS 3-2 WILD; BRUINS 4-3 IN OT"),
+    ("RUGBY", "FRANCE EDGE S. AFRICA BY SIX"),
+    ("GOLF", "VON DELLINGSHAUSEN WINS AUS PGA"),
+    ("WBBL", "HEAT REACH FINALS; HOBART WIN"),
+    ("SPACE", "SPACEX FLIES TWICE IN ONE DAY"),
+    ("ISRAEL", "NETANYAHU MEETS EISENKOT"),
+    ("PORTUGAL", "PORTO STAY PERFECT, 2-0"),
+    ("SCOTLAND", "HEARTS BEAT CELTIC 3-1"),
 ]
 
 # ---------------------------------------------------------------- layout
@@ -395,44 +428,62 @@ def draw_header(cv):
 def draw_hero(cv, st, x, y, w, h):
     cv.rect(x, y, w, h, HERO_BG)
     cv.rect(x, y, 8, h, st["accent"])
-    st["icon"](cv, x + 26, y + (h - 84) // 2, 84, st["accent"])
-    tx = x + 132
-    draw_text(cv, tx, y + 22, st["title"], NAVY_DK, 3)
-    lines = wrap(st["desc"], w - 132 - 24, 2)
-    ly = y + 62
-    for ln in lines:
+    st["icon"](cv, x + 26, y + (h - 64) // 2, 64, st["accent"])
+    tx = x + 112
+    draw_text(cv, tx, y + 12, st["title"], NAVY_DK, 3)
+    lines = wrap(st["desc"], w - 112 - 24, 2)
+    ly = y + 46
+    for ln in lines[:2]:
         draw_text(cv, tx, ly, ln, INK, 2)
-        ly += 20
-    draw_text(cv, tx, y + h - 26, st["src"], MUTED, 1)
+        ly += 18
+    draw_text(cv, tx, y + h - 20, st["src"], MUTED, 1)
 
 
 def draw_row(cv, st, x, y, w, h):
     cv.rect(x, y, w, h, CARD)
     cv.rect(x, y, 6, h, st["accent"])
-    st["icon"](cv, x + 22, y + (h - 68) // 2, 68, st["accent"])
-    tx = x + 112
-    draw_text(cv, tx, y + 14, st["title"], NAVY_DK, 3)
-    lines = wrap(st["desc"], w - 112 - 24, 2)
-    ly = y + 48
+    st["icon"](cv, x + 20, y + (h - 52) // 2, 52, st["accent"])
+    tx = x + 92
+    draw_text(cv, tx, y + 8, st["title"], NAVY_DK, 3)
+    draw_text(cv, x + w - text_w(st["src"], 1) - 14, y + 8, st["src"], MUTED, 1)
+    lines = wrap(st["desc"], w - 92 - 24, 2)
+    ly = y + 32
     for ln in lines[:2]:
         draw_text(cv, tx, ly, ln, INK, 2)
-        ly += 20
-    draw_text(cv, x + w - text_w(st["src"], 1) - 16, y + h - 20, st["src"], MUTED, 1)
+        ly += 17
+    return
+
+
+def draw_briefs(cv, y0):
+    # Band of twenty more one-line stories, two columns.
+    title = "ALSO ON 29 NOVEMBER - TWENTY MORE STORIES"
+    draw_text(cv, (W - text_w(title, 2)) // 2, y0, title, NAVY, 2)
+    mx, gap = 16, 12
+    cw = (W - 2 * mx - gap) // 2
+    for i, (tag, text) in enumerate(BRIEFS):
+        col, row = i % 2, i // 2
+        x = mx + col * (cw + gap)
+        y = y0 + 22 + row * 16
+        cv.rect(x, y + 3, 8, 8, GOLD)
+        tx = draw_text(cv, x + 14, y, tag + ": ", NAVY, 2)
+        draw_text(cv, tx, y, text, INK, 2)
 
 
 def render():
     cv = Canvas(W, H, BG)
     draw_header(cv)
     hero = STORIES[0]
-    draw_hero(cv, hero, 8, 150, W - 16, 146)
-    y = 308
+    draw_hero(cv, hero, 8, 150, W - 16, 104)
+    y = 264
     for st in STORIES[1:]:
-        draw_row(cv, st, 8, y, W - 16, 94)
-        y += 97
+        draw_row(cv, st, 8, y, W - 16, 72)
+        y += 76
+    cv.hline(8, 1015, 800, MUTED)
+    draw_briefs(cv, 808)
     draw_text(cv, 8, 1002, "SOURCES: REUTERS, AP, AFP, BLOOMBERG, AL JAZEERA, RFE/RL, XINHUA, CEC, FORMULA 1",
               MUTED, 1)
-    draw_text(cv, W - 8 - text_w("EVENING EDITION", 1), 1002,
-              "EVENING EDITION", MUTED, 1)
+    draw_text(cv, W - 8 - text_w("FINAL EDITION", 1), 1002,
+              "FINAL EDITION", MUTED, 1)
     return cv
 
 

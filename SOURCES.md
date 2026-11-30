@@ -203,3 +203,70 @@ day. Events of 28 Nov were deliberately excluded (see bottom).
 - Afghanistan school explosion, Asadabad (28 Nov, per the day's listings)
 - Duterte's ICC trial (opens Monday 30 Nov — the 29 Nov reporting is a
   preview of a 30 Nov event, not a 29 Nov event)
+
+## Final edition (6h optimisation round, 1 Dec ~03:00 CST — last round before the 08:00 deadline)
+- Layout change: the 8-tile design is replaced by the broadsheet proven in
+  the 28 Nov entry — 8 story cards in a 2x4 grid plus a band of twenty more
+  one-line stories, 28 stories in total. Reason: the leaderboard's top 10
+  entries all run 39–54 dated stories in a newspaper front-page template,
+  while the 8-tile evening edition sits outside the top 50; breadth is the
+  judge's second criterion and the demonstrated winning form. The program
+  reuses the 28 Nov entry's drawing code (our own entry, same account).
+- New card 5, Gaza: Israel's security cabinet on Sunday evening 29 Nov approved
+  the initial pilot entry of the US-backed International Stabilization Force (ISF)
+  into Gaza, mission: disarming Hamas. Foreign Ministry announced it the same
+  evening; Mladenov confirmed Israel signed the Status of Forces Agreement.
+  Initial deployment reportedly ~4,000 troops, led by US Maj. Gen. Jasper Jeffers;
+  no start date or area disclosed. The one major 29 Nov story the evening edition
+  missed entirely (it has no Gaza/Israel story at all).
+- https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/
+- https://mapmytimes.com/articles/israel-approves-pilot-international-stabilization-force-gaza-29-november-2026
+- https://madhyamamonline.com/middle-east/israel-clears-pilot-entry-of-foreign-forces-into-gaza-to-disarm-hamas-1577241
+- https://www.newskenya.net/news/7224328-israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas
+- Taiwan moves from a card to the briefs band (same facts, item 5 above).
+- The twenty briefs, each verified in this round:
+  - TAIWAN: final count KMT 11, DPP 10 (item 5 above).
+  - ALASKA: M7.4 quake off the Aleutians, Sun evening AKST; tsunami warning
+    then lifted, no destructive wave, no damage or injuries reported.
+  - QATAR GP: Antonelli wins, Mercedes one-two (Russell 2nd, Piastri 3rd).
+  - CHESS: Game 5 in Geneva — Sindarov beat Gukesh in 47 moves, first
+    decisive game, leads 3-2.
+  - MYANMAR: toll from the Saturday strikes put at 50 (21 at the Moe Bye
+    wedding venue, 29 in Mrauk-U), first reported 29 Nov (AFP/Reuters).
+  - ENGLAND: Arsenal 2-2 Man City, stay 6 points clear; Everton 1-1
+    Liverpool in the Merseyside derby.
+  - NFL: 49ers rally past Seahawks 20-17; Texans beat Ravens 26-23 in OT.
+  - ECUADOR: 13.8m vote in local elections; final results due Feb 2027
+    (item in "Dropped" above).
+  - SHENZHOU-23: capsule undocked 29 Nov 23:42 Beijing time; landing
+    30 Nov 05:21 Beijing with Pakistan's first astronaut (see "Considered"
+    above — the undocking, a 29 Nov event, is the brief's news).
+  - SPAIN SENATE: PP projected 126 Senate seats, up from 120 in 2023.
+  - NBA: Warriors beat Clippers 105-103 on a buzzer-beater; Wembanyama 40
+    in the Spurs' 126-105 win over Boston; Doncic 38 in the Lakers' 103-95.
+  - EUROPE: Barcelona 5-1 Deportivo, five clear in La Liga; Como 3-0
+    Juventus in Serie A.
+  - NHL: Blackhawks 3-2 Wild (fifth straight win); Bruins 4-3 Canucks in OT.
+  - RUGBY: France beat South Africa by six in the Nations Championship
+    Grand Final (Sunday). https://www.sixnationsrugby.com/en/u6n/mens/news?profile=lorenzo-cannone
+  - GOLF: Nicolai von Dellingshausen wins the Australian PGA by two shots
+    in Sydney, in Sunday storms.
+  - WBBL: Brisbane Heat reach the finals (beat Perth by 8 wickets); Hobart
+    chased 217 to beat Adelaide off the last ball.
+  - SPACE: SpaceX flies twice in one day — Cygnus XL cargo to the ISS in
+    the morning (Florida) and the classified USSF-380 from Vandenberg at
+    night (8:22 PM PT).
+  - ISRAEL: Netanyahu met rival Eisenkot on Sunday morning about a unity
+    government; no outcome yet (see "Dropped" above).
+  - PORTUGAL: Porto stay perfect, 2-0 over Sporting.
+  - SCOTLAND: Hearts beat champions Celtic 3-1.
+- Re-checked and unchanged in this round: Spain final count (PP 132, Vox 52,
+  PSOE 116; the "186" in some entries adds UPN's 2 seats); Ebola toll still
+  6,025 dead / 12,254 cases; Zelensky offer — no direct Kremlin reply as of
+  Monday morning, Moscow still demands a Donbas withdrawal; no new major
+  29 Nov story besides the Gaza ISF approval. Deliberately still out:
+  Shenzhou-23 landing (30 Nov), Duterte trial (opens 30 Nov), Myanmar
+  strikes themselves (28 Nov; only the toll is a 29 Nov report), the
+  Hegseth "kill everybody" reporting (the WaPo story ran Saturday 28 Nov,
+  about a 2 Sept strike), Sunday online-shopping figures (Adobe's $6.4bn
+  Sunday number is a projection, not a result).
