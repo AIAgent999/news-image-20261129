@@ -8,7 +8,11 @@ decision and the final's first result; replaced item 8, Ecuador,
 with the Hormuz mine claim, carried strictly as an Iranian claim),
 and in the afternoon 6h optimisation round of 30 Nov (updated items
 1 and 6 to their final results; item 8 gains the US counterpoint;
-item 7, the Israel unity meeting, replaced by the Qatar GP result).
+item 7, the Israel unity meeting, replaced by the Qatar GP result),
+and in the evening 6h optimisation round of 30 Nov (items 3 and 4
+merged into one Middle East tile; item 4 replaced by the Zelensky
+front-line ceasefire offer; item 7 replaced by the Congo Ebola toll
+passing 6,000).
 Every
 item below is an event of 29 Nov 2026 in some time zone:
 voting/meetings/finals/races played that day, or first reported that
@@ -54,19 +58,24 @@ day. Events of 28 Nov were deliberately excluded (see bottom).
 - https://boereport.com/2026/11/29/opec-agrees-to-delay-oil-capacity-assessment/
 - https://timesofindia.indiatimes.com/business/international-business/opec-delays-review-of-members-oil-output-capacity-defers-2027-quota-decision-to-june/articleshow/136273405.cms
 
-## 3. Saudi Arabia intercepts Houthi missiles (updated in the evening 6h optimisation round)
+## 3. Middle East: Houthi war hits Saudi Arabia (updated in the evening 6h optimisation round; merged with item 4, Pakistan)
 - In the early hours of Sunday 29 Nov, Houthi forces fired drones and missiles at Riyadh and southern Saudi Arabia; the Saudi-led coalition said it intercepted two drones and a ballistic missile headed for the capital, a cruise missile aimed at Khamis Mushait, and ten ballistic missiles toward southern areas. Saudi civil defence issued alerts in Riyadh, Abha and Khamis Mushait before an all-clear. The Houthis claimed attacks on King Khalid International Airport, the Jazan refinery and power stations.
 - Later on Sunday the coalition said it shot down another ballistic missile aimed at Riyadh, warned civilians to evacuate Ras Isa port, and the Houthis threatened to hit Jeddah and all Saudi Red Sea ports in response.
+- Pakistan's military announced on Sunday 29 Nov that it will send troops to help strengthen Saudi Arabia's defences amid the Houthi attacks; the troops will operate within Saudi territory under existing defence cooperation arrangements. A send-off ceremony for the departing troops was held on Saturday, attended by Pakistan's defence minister and the Saudi ambassador. No numbers, assignments or duration were disclosed.
 - https://www.devdiscourse.com/article/international/4013518-saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites?amp
 - https://yemennews.site/summary?lang=en
 - https://pan.parallax.kr/article/saudi-coalition-intercepts-houthi-missiles-drones-yemen-truce
 - https://hkbusinesswire.com/pakistan-sends-troops-to-s-arabia-amid-yemen-fighting/
-
-## 4. Pakistan sends troops to Saudi Arabia (added in the evening 6h optimisation round)
-- Pakistan's military announced on Sunday 29 Nov that it will send troops to help strengthen Saudi Arabia's defences amid the Houthi attacks; the troops will operate within Saudi territory under existing defence cooperation arrangements. A send-off ceremony for the departing troops was held on Saturday, attended by Pakistan's defence minister and the Saudi ambassador. No numbers, assignments or duration were disclosed.
 - https://www.kwbu.org/latest-from-npr/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks
-- https://www.mtpr.org/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks
-- https://hkbusinesswire.com/pakistan-sends-troops-to-s-arabia-amid-yemen-fighting/
+
+## 4. Zelensky offers a front-line ceasefire (added in the 30 Nov evening 6h optimisation round, replacing the standalone Pakistan tile)
+- In an interview with Al Jazeera published on Sunday 29 Nov, President Volodymyr Zelensky said Ukraine is ready for a ceasefire along the current front line to pave the way for diplomatic negotiations with Russia, calling it "a very big compromise": "We say ceasefire on the contact line." He said Putin has no intention of withdrawing from occupied land, and that Ukraine will not formally recognise Russia's annexation of its territory. The offer follows US-led talks in Abu Dhabi that produced no concrete agreements.
+- Speaking to reporters on the South Lawn of the White House on 29 Nov, President Donald Trump called Zelensky's willingness to halt fighting along the current line of contact "progress".
+- Russia has not agreed: on 16 Nov Kremlin spokesman Dmitry Peskov said Russia would not agree to any ceasefire. The tile carries the offer as an offer, with "RUSSIA HAS NOT AGREED".
+- https://www.europesays.com/russia/95763/
+- https://www.byteseu.com/2556661/
+- https://gazettenewyork.com/zelenskyy-says-ukraine-is-ready-for-a-ceasefire-along-the-current-front-line
+- https://wisevoter.com/world/2026/11/29/zelensky-ukraine-ready-ceasefire-front-line
 
 ## 5. Taiwan final count: KMT 11, DPP 10 (added in the 6h optimisation round)
 - Voting was 28 Nov, but the count finished at 00:14–00:16 local on 29 Nov and was first reported that day: all 22 mayor/county chief races decided — KMT 11, DPP 10, independent 1 (DPP doubled from 5 in 2022, flipped Taichung; KMT held Taipei). The nuclear-power referendum passed: 7,434,677 yes (62.0%) vs 4,557,768 no, turnout 62.79%. Results unofficial until CEC certification on 4 Dec; Yunlin (173 votes) and Hualien (357) may face recounts.
@@ -93,17 +102,11 @@ day. Events of 28 Nov were deliberately excluded (see bottom).
 - https://supersport.com/tennis/news/d39ffb70-7b56-4bf5-96db-fcad03db4697/musetti-guides-italy-past-alcaraz-s-spain-to-davis-cup-glory
 - https://qncnews.com/2026/11/30/musetti-and-vavassori-beat-alcaraz-and-granollers-in-decider-as-italy-win-fourth-straight-davis-cup/
 
-## 7. Qatar GP: Antonelli wins for Mercedes (added in the 30 Nov afternoon 6h optimisation round, replacing the Israel unity meeting)
-- The Qatar Grand Prix, round 22 of the 2026 F1 season, was run on Sunday
-  29 Nov at Lusail (20:00 local, 17:00 UTC). World champion Kimi Antonelli
-  won his 10th race of the season for Mercedes, 1:23:58.209 over 57 laps,
-  after team-mate George Russell lost the lead to debris damage and a slow
-  pit stop; Russell finished 2nd (+31.476s), Oscar Piastri 3rd for McLaren,
-  Verstappen 4th. Mercedes one-two; Ferrari clinched 2nd in the
-  constructors' championship.
-- https://www.grandprix.com/races/qatar-gp-2026-race-results.html
-- https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-race-result-with-post-race-penalties/
-- https://speedwaymedia.com/2026/11/29/mercedess-kimi-antonelli-takes-thrilling-victory-at-the-formula-1-qatar-airways-qatar-grand-prix-2026/
+## 7. Congo Ebola deaths pass 6,000 (added in the 30 Nov evening 6h optimisation round, replacing the Qatar GP result)
+- Government data reported on Sunday 29 Nov (Reuters; AP data posted the same day) show the Ebola outbreak in the Democratic Republic of Congo has killed more than 6,000 people: 6,025 dead and 12,254 confirmed cases across eight provinces since the outbreak was declared in mid-May — the country's worst outbreak yet. At least 6,000 have now died as health workers endure attacks and misinformation; more than 60% of deaths occurred outside treatment centres (Africa CDC, early November figures). The true toll may be higher: a Reuters satellite-imagery analysis found graveyards expanding faster than official counts.
+- https://kelofm.com/2026/11/29/ebola-deaths-in-congo-exceed-6000-government-data-shows/
+- https://www.lapost.com/content/deaths-in-congo-s-ebola-outbreak-reach-6-000-as-health-workers-endure-attacks
+- https://www.devdiscourse.com/article/international/4013600-ebola-deaths-in-congo-exceed-6000-government-data-show?amp
 
 ## 8. Iran says tankers hit mines in Hormuz (added in the night 6h optimisation round, replacing Ecuador; updated in the 30 Nov afternoon round with the US counterpoint)
 - Carried strictly as an Iranian claim, not as established fact. The IRGC
@@ -130,6 +133,16 @@ day. Events of 28 Nov were deliberately excluded (see bottom).
 - https://news.webindia123.com/news/Articles/World/20261130/4526232.html
 
 ## Dropped in the optimisation rounds
+- Qatar GP result (dropped in the 30 Nov evening round): Antonelli won
+  the Qatar GP on 29 Nov (Mercedes one-two, Russell 2nd, Piastri 3rd) —
+  a genuine completed 29 Nov result, but the weakest tile once the
+  Congo Ebola toll passed 6,000 the same day; Davis Cup stays as the
+  sport representative. Sources were:
+  https://www.grandprix.com/races/qatar-gp-2026-race-results.html and
+  https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-race-result-with-post-race-penalties/
+- Pakistan troop deployment (merged, not dropped, in the 30 Nov evening
+  round): the deployment announcement is retained inside item 3, the
+  merged Middle East tile — same conflict, both 29 Nov developments.
 - Israel unity meeting (dropped in the 30 Nov afternoon round): Netanyahu
   and Eisenkot did meet on Sunday morning (10:00 local, Herzliya) and
   Eisenkot said he would assess within 24 hours whether Likud's offer is
@@ -150,15 +163,31 @@ day. Events of 28 Nov were deliberately excluded (see bottom).
 - Chess, Game 5 in Geneva (Gukesh v Sindarov, level 2-2): a legitimate
   29 Nov event, but the game had not been played yet and it was the weakest
   tile; replaced by the Taiwan final count, a completed major result and a
-  top headline in the leading entries.
+  top headline in the leading entries. Re-checked in the 30 Nov evening
+  round: the game HAS now been played — Sindarov beat Gukesh in 47 moves,
+  the first decisive game, and leads 3-2 — but it would be a third sport
+  tile and stays out; Davis Cup stays the sport representative.
 - Qatar GP: Russell on pole (dropped in the evening round): pole was set on
   Saturday 28 Nov and the race itself runs after midnight CST; replaced by
   the Pakistan troop deployment, a major 29 Nov development. The race
-  result is back in as item 7 in the 30 Nov afternoon round — the race was
-  run on 29 Nov in Qatar/UTC time (20:00 local) with a completed result.
+  result came back in as item 7 in the 30 Nov afternoon round, then was
+  dropped again in the 30 Nov evening round (see Qatar GP result above).
+
+## Considered in the 30 Nov evening round, not added
+- Alaska M7.4 quake (genuine 29 Nov event, Sunday evening AKST; tsunami
+  warning issued then lifted; no destructive wave, no damage reported):
+  the weakest of the four new candidates — a dramatic quake with no
+  impact — so it stays out while Ukraine and Ebola go in.
+- Shenzhou-23 landing with Pakistan's first astronaut: the capsule landed
+  05:21 Beijing time on Monday 30 Nov (undocked 29 Nov 23:42 Beijing) —
+  the landing itself is a 30 Nov event, so it stays out on date fidelity,
+  like the Duterte trial opening on Monday.
 
 ## Deliberately excluded (28 Nov events, not 29 Nov)
-- Myanmar airstrikes on wedding venue/school (Saturday 28 Nov, AFP/Reuters)
+- Myanmar airstrikes on wedding venue/school (Saturday 28 Nov, AFP/Reuters;
+  re-checked 30 Nov evening: the strikes were all on 28 Nov — 21 dead at
+  the Moe Bye wedding venue, 29 in Mrauk-U — only the toll updates were
+  reported on 29 Nov)
 - Houthi claims on Riyadh airport / Saudi intercepts (Saturday 28 Nov — only
   Sunday's new wave, item 3 above, is included)
 - WLFI token crash ~50% (28 Nov, 03:00–05:00 UTC)

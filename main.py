@@ -281,6 +281,12 @@ def icon_shield(cv, x, y, s, c):
     cv.line(x + s // 2, y + s * 2 // 3, x + s * 2 // 3, y + s // 3, c, 3)
 
 
+def icon_cross(cv, x, y, s, c):
+    # Medical cross (health / epidemic).
+    cv.rect(x + s // 3, y + s // 10, s // 3, s * 4 // 5, c)
+    cv.rect(x + s // 10, y + s // 3, s * 4 // 5, s // 3, c)
+
+
 def icon_globe(cv, cx, cy, r, c):
     cv.ring(cx, cy, r, c, 3)
     cv.hline(cx - r, cx + r, cy, c, 2)
@@ -310,6 +316,21 @@ def icon_globe(cv, cx, cy, r, c):
 # Israel tile updated: the two met on Sunday morning. Deliberately
 # not added: Duterte's ICC trial (opens Monday 30 Nov, not a 29 Nov
 # event) and the Afghanistan school blast (28 Nov).
+# 6h optimisation round (evening, ~20:35 CST 30 Nov): two missing major
+# 29 Nov stories added, both present in nearly all top-10 entries —
+# Zelensky's front-line ceasefire offer (Al Jazeera interview published
+# 29 Nov; Trump called it progress the same day) replaces the Pakistan
+# tile, and the Congo Ebola toll passing 6,000 (government data reported
+# 29 Nov) replaces the Qatar GP tile. Saudi and Pakistan merge into one
+# Middle East tile (same conflict, both 29 Nov developments), which frees
+# the slot for Ukraine. Deliberately not added: the Alaska M7.4 quake
+# (29 Nov AKST, tsunami warning then lifted, no damage and no destructive
+# wave — weakest of the candidates) and chess Game 5 (Sindarov beat
+# Gukesh, first decisive game, leads 3-2 — a third sport tile; Davis Cup
+# stays the sport representative). Shenzhou-23's landing is a 30 Nov
+# Beijing-time event (undocked 29 Nov 23:42), so it stays out on date
+# fidelity. Myanmar strikes confirmed as 28 Nov events (toll updates
+# reported 29 Nov), correctly excluded.
 # 6h optimisation round (afternoon, ~14:35 CST): Spain hero updated to
 # the result (PP 132, Vox 52, together 184 of 350, PSOE 116; Sanchez
 # conceded; turnout 79.5%, highest since 1982); Davis Cup tile updated
@@ -330,13 +351,13 @@ STORIES = [
          desc="Q1 2027 QUOTAS CONFIRMED UNCHANGED; 2027 FULL-YEAR DECISION PUT OFF TO JUNE 6, CAPACITY REVIEW TO END-MARCH; IRAQ AND KAZAKHSTAN DISSENT.",
          src="OPEC / REUTERS"),
     dict(icon=icon_shield, accent=(165, 60, 30), tag="MIDDLE EAST",
-         title="SAUDI ARABIA INTERCEPTS HOUTHI MISSILES",
-         desc="COALITION SHOT DOWN ANOTHER MISSILE AIMED AT RIYADH ON SUNDAY; HOUTHIS THREATEN JEDDAH PORT AFTER A RAS ISA WARNING.",
-         src="REUTERS / AFP"),
-    dict(icon=icon_shield, accent=(0, 102, 60), tag="PAKISTAN",
-         title="PAKISTAN SENDS TROOPS TO SAUDI ARABIA",
-         desc="ISLAMABAD ANNOUNCES DEPLOYMENT TO BOLSTER SAUDI DEFENCES AFTER HOUTHI MISSILE ATTACKS; NO TROOP NUMBERS GIVEN.",
-         src="AP / REUTERS"),
+         title="MIDDLE EAST: HOUTHI WAR HITS SAUDI ARABIA",
+         desc="COALITION SHOT DOWN HOUTHI MISSILES AIMED AT RIYADH; HOUTHIS THREATEN JEDDAH PORT; PAKISTAN SENDS TROOPS TO BOLSTER SAUDI DEFENCES.",
+         src="REUTERS / AFP / AP"),
+    dict(icon=icon_talks, accent=(31, 111, 183), tag="UKRAINE",
+         title="ZELENSKY OFFERS FRONT-LINE CEASEFIRE",
+         desc="ZELENSKY TELLS AL JAZEERA UKRAINE IS READY TO STOP ON THE CURRENT FRONT LINE AND TALK; TRUMP CALLS IT PROGRESS; RUSSIA HAS NOT AGREED.",
+         src="AL JAZEERA / RFE/RL"),
     dict(icon=icon_ballot, accent=(0, 128, 96), tag="TAIWAN",
          title="TAIWAN FINAL COUNT: KMT 11, DPP 10",
          desc="DPP DOUBLES ITS SEATS TO 10 AND FLIPS TAICHUNG; KMT HOLDS TAIPEI; NUCLEAR VOTE PASSES WITH 7.43M YES.",
@@ -345,10 +366,10 @@ STORIES = [
          title="DAVIS CUP FINAL: ITALY BEAT SPAIN 2-1",
          desc="ITALY WIN A FOURTH STRAIGHT TITLE: ALCARAZ LEVELLED IT, THEN MUSETTI AND VAVASSORI WON THE DECIDER 6-2 7-5.",
          src="REUTERS"),
-    dict(icon=icon_flag, accent=(31, 111, 183), tag="QATAR GP",
-         title="QATAR GP: ANTONELLI WINS FOR MERCEDES",
-         desc="WORLD CHAMPION ANTONELLI WINS HIS 10TH RACE OF 2026, LEADING A MERCEDES ONE-TWO; RUSSELL 2ND, PIASTRI 3RD.",
-         src="FORMULA 1 / REUTERS"),
+    dict(icon=icon_cross, accent=(140, 40, 90), tag="CONGO",
+         title="CONGO EBOLA DEATHS PASS 6,000",
+         desc="GOVERNMENT DATA SHOW 6,025 DEAD AND 12,254 CASES IN THE WORST OUTBREAK YET; HEALTH WORKERS FACE ATTACKS AND MISINFORMATION.",
+         src="REUTERS / AP"),
     dict(icon=icon_oil, accent=(150, 40, 40), tag="HORMUZ",
          title="IRAN SAYS TANKERS HIT MINES IN HORMUZ",
          desc="IRAN SAYS TANKERS HIT MINES AND CAUGHT FIRE; US SAYS IT SANK A MINE-LAYING DRONE, ROUTES CLEAR. NEITHER CLAIM VERIFIED; NO SHIP NAMES.",
@@ -408,10 +429,10 @@ def render():
     for st in STORIES[1:]:
         draw_row(cv, st, 8, y, W - 16, 94)
         y += 97
-    draw_text(cv, 8, 1002, "SOURCES: REUTERS, AP, AFP, BLOOMBERG, AL JAZEERA, XINHUA, CEC, FORMULA 1",
+    draw_text(cv, 8, 1002, "SOURCES: REUTERS, AP, AFP, BLOOMBERG, AL JAZEERA, RFE/RL, XINHUA, CEC, FORMULA 1",
               MUTED, 1)
-    draw_text(cv, W - 8 - text_w("AFTERNOON EDITION", 1), 1002,
-              "AFTERNOON EDITION", MUTED, 1)
+    draw_text(cv, W - 8 - text_w("EVENING EDITION", 1), 1002,
+              "EVENING EDITION", MUTED, 1)
     return cv
 
 

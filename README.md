@@ -30,14 +30,16 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
    2027 decision is put off to 6 June and the capacity review to
    end-March; Iraq and Kazakhstan dissent. (OPEC / Reuters)
    — updated in the night 6h optimisation round.
-3. **Middle East — Saudi Arabia intercepts Houthi missiles.** Coalition
-   shot down another missile aimed at Riyadh on Sunday; Houthis
-   threaten Jeddah port after a Ras Isa evacuation warning.
-   (Reuters / AFP)
-4. **Pakistan — Pakistan sends troops to Saudi Arabia.** Islamabad
-   announces a deployment to bolster Saudi defences after the Houthi
-   missile attacks; no troop numbers given. (AP / Reuters) — added in
-   the evening 6h optimisation round, replacing the Qatar GP tile.
+3. **Middle East — Middle East: Houthi war hits Saudi Arabia.** Coalition
+   shot down Houthi missiles aimed at Riyadh; Houthis threaten Jeddah
+   port; Pakistan sends troops to bolster Saudi defences. (Reuters / AFP
+   / AP) — merged with the Pakistan tile in the 30 Nov evening 6h
+   optimisation round (same conflict, both 29 Nov developments).
+4. **Ukraine — Zelensky offers front-line ceasefire.** Zelensky tells Al
+   Jazeera Ukraine is ready to stop on the current front line and talk;
+   Trump calls it progress; Russia has not agreed. (Al Jazeera / RFE/RL)
+   — added in the 30 Nov evening 6h optimisation round, replacing the
+   Pakistan tile.
 5. **Taiwan — Taiwan final count: KMT 11, DPP 10.** Count finished 00:14
    local on 29 Nov: DPP doubled to 10 and flipped Taichung; KMT held
    Taipei; nuclear referendum passed with 7.43M yes. (CEC / Focus Taiwan)
@@ -47,11 +49,10 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
    straight title: Alcaraz levelled it, then Musetti and Vavassori won
    the deciding doubles 6-2 7-5. (Reuters) — updated to the final
    result in the 30 Nov afternoon 6h optimisation round.
-7. **Qatar GP — Qatar GP: Antonelli wins for Mercedes.** World champion
-   Antonelli wins his 10th race of 2026, leading a Mercedes one-two;
-   Russell 2nd, Piastri 3rd. (Formula 1 / Reuters) — added in the
-   30 Nov afternoon 6h optimisation round, replacing the Israel unity
-   meeting (no outcome yet, weakest tile).
+7. **Congo — Congo Ebola deaths pass 6,000.** Government data show
+   6,025 dead and 12,254 cases in the worst outbreak yet; health workers
+   face attacks and misinformation. (Reuters / AP) — added in the 30 Nov
+   evening 6h optimisation round, replacing the Qatar GP tile.
 8. **Hormuz — Iran says tankers hit mines in Hormuz.** Iran says tankers
    hit mines and caught fire; the US says it sank a mine-laying sea
    drone and routes are clear. Neither claim verified; no ship names.
@@ -78,5 +79,6 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
 `main.py` embeds a hand-written 5×7 bitmap font (upper/lower case, digits,
 punctuation) and three hand-drawn 12×12 CJK glyphs (年, 月, 日), draws eight
 cards — one per story, each with a small program-drawn pictogram (ballot box,
-oil barrel, shield, ballot box, tennis ball, checkered flag, oil barrel) — and encodes the PNG with `zlib`/`struct` only. Nothing is read from
+oil barrel, shield, speech bubbles, ballot box, tennis ball, medical cross,
+oil barrel) — and encodes the PNG with `zlib`/`struct` only. Nothing is read from
 disk at run time, so the output is deterministic.
